@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset=gb2312 " />
-<title>²©¿Í</title>
+<title>博客</title>
 <link rel="stylesheet" href="css/reset.css" />
 <link rel="stylesheet" href="css/main.css" />
 </head>
@@ -11,37 +11,37 @@
 		<header>
 			<nav>
 				<div class="logo">
-					<a href="#">ÁÖÁÖÁÖ</a>
+					<a href="#">林林林</a>
 				</div>
 				<ul>
-					<li><a href="#">Ê×Ò³</a>
+					<li><a href="#">首页</a>
 					</li>
-					<li><a href="#">Ê×Ò³</a>
+					<li><a href="#">首页</a>
 					</li>
-					<li><a href="#">Ê×Ò³</a>
+					<li><a href="#">首页</a>
 					</li>
-					<li><a href="#">Ê×Ò³</a>
+					<li><a href="#">首页</a>
 					</li>
 				</ul>
 			</nav>
 			<div id="banner">
 				<div class="inner">
 					<div class="hr"></div>
-					<h1>ÁÖÁÖÁÖÁÖ</h1>
+					<h1>林林林林</h1>
 					<div class="hr"></div>
-					<p class="sub-heading">ÕâÑù×ÓÄúÏëµ½ÁËCSS
-						resetÁËÂð£¿¿´ÕâÀïµÄa±êÇ©ÊôÐÔÒÔ¼°imgÊôÐÔ£¬ÎÒÃÇ·¢ÏÖÎÒÃÇ¿É</p>
-					<button>ÁË½âÎÒ</button>
-					<div class="more">¸ü¶à</div>
+					<p class="sub-heading">这样子您想到了CSS
+						reset了吗？看这里的a标签属性以及img属性，我们发现我们可</p>
+					<button>了解我</button>
+					<div class="more">更多</div>
 				</div>
 			</div>
 		</header>
 		<div class="content">
 			<section class="green-section">
 				<div class="wrapper">
-					<h2>°®³ÔµÄº¢×Ó¶¼ÊÇºÃº¢×Ó</h2>
+					<h2>爱吃的孩子都是好孩子</h2>
 					<div class="hr"></div>
-					<p class="sub-heading">°®³ÔµÄº¢×Ó¶¼ÊÇºÃº¢×Ó,°®³ÔµÄº¢×Ó¶¼ÊÇºÃº¢×Ó,°®³ÔµÄº¢×Ó¶¼ÊÇºÃº¢×Ó</p>
+					<p class="sub-heading">爱吃的孩子都是好孩子,爱吃的孩子都是好孩子,爱吃的孩子都是好孩子</p>
 				</div>
 				<div class="icon-group">
 					<span class="icon">abc</span> <span class="icon">abc</span> <span
@@ -54,18 +54,18 @@
 						<img src="img/pic01.jpg" alt="" />
 					</div>
 					<div class="text-section">
-						<h2>´Ò´ÒÈËÉú</h2>
-						<div class="sub-heading">ÄÄÐ©Äê¡£¡£¡£</div>
-						<p>µ±½ñÁ÷ÐÐµÄä¯ÀÀÆ÷(Èç:Firefox¡¢Opera¡¢Internet
-							Explorer¡¢Chrome¡¢SafariµÈµÈ)ÖÐ£¬ÓÐÒ»Ð©¶¼ÊÇÒÔ×Ô¼ºµÄ·½Ê½È¥Àí½âCSS¹æ·¶£¬Õâ¾Í»áµ¼ÖÂÓÐµÄä¯ÀÀÆ÷¶ÔCSSµÄ½âÊÍÓëÉè¼ÆÊ¦µÄCSS¶¨Òå³õÖÔÏà³åÍ»£¬Ê¹µÃÍøÒ³µÄÑù×ÓÔÚÄ³Ð©ä¯ÀÀÆ÷ÏÂÄÜÕýÈ·°´ÕÕÉè¼ÆÊ¦µÄÏë·¨ÏÔÊ¾£¬µ«ÓÐÐ©ä¯ÀÀÆ÷È´²¢Ã»ÓÐ°´ÕÕÉè¼ÆÊ¦ÏëÒªµÄÑù×ÓÏÔÊ¾³öÀ´£¬Õâ¾Íµ¼ÖÂä¯ÀÀÆ÷µÄ¼æÈÝÐÔÎÊÌâ¡£¸üÔãµÄÊÇ£¬ÓÐµÄä¯ÀÀÆ÷ÍêÈ«ÎÞÊÓCSSµÄÒ»Ð©ÉùÃ÷ºÍÊôÐÔ¡£</p>
+						<h2>匆匆人生</h2>
+						<div class="sub-heading">哪些年。。。</div>
+						<p>当今流行的浏览器(如:Firefox、Opera、Internet
+							Explorer、Chrome、Safari等等)中，有一些都是以自己的方式去理解CSS规范，这就会导致有的浏览器对CSS的解释与设计师的CSS定义初衷相冲突，使得网页的样子在某些浏览器下能正确按照设计师的想法显示，但有些浏览器却并没有按照设计师想要的样子显示出来，这就导致浏览器的兼容性问题。更糟的是，有的浏览器完全无视CSS的一些声明和属性。</p>
 					</div>
 				</div>
 				<div class="article-preview clearfix">
 					<div class="text-section">
-						<h2>´Ò´ÒÈËÉú</h2>
-						<div class="sub-heading">ÄÄÐ©Äê¡£¡£¡£</div>
-						<p>µ±½ñÁ÷ÐÐµÄä¯ÀÀÆ÷(Èç:Firefox¡¢Opera¡¢Internet
-							Explorer¡¢Chrome¡¢SafariµÈµÈ)ÖÐ£¬ÓÐÒ»Ð©¶¼ÊÇÒÔ×Ô¼ºµÄ·½Ê½È¥Àí½âCSS¹æ·¶£¬Õâ¾Í»áµ¼ÖÂÓÐµÄä¯ÀÀÆ÷¶ÔCSSµÄ½âÊÍÓëÉè¼ÆÊ¦µÄCSS¶¨Òå³õÖÔÏà³åÍ»£¬Ê¹µÃÍøÒ³µÄÑù×ÓÔÚÄ³Ð©ä¯ÀÀÆ÷ÏÂÄÜÕýÈ·°´ÕÕÉè¼ÆÊ¦µÄÏë·¨ÏÔÊ¾£¬µ«ÓÐÐ©ä¯ÀÀÆ÷È´²¢Ã»ÓÐ°´ÕÕÉè¼ÆÊ¦ÏëÒªµÄÑù×ÓÏÔÊ¾³öÀ´£¬Õâ¾Íµ¼ÖÂä¯ÀÀÆ÷µÄ¼æÈÝÐÔÎÊÌâ¡£¸üÔãµÄÊÇ£¬ÓÐµÄä¯ÀÀÆ÷ÍêÈ«ÎÞÊÓCSSµÄÒ»Ð©ÉùÃ÷ºÍÊôÐÔ¡£</p>
+						<h2>匆匆人生</h2>
+						<div class="sub-heading">哪些年。。。</div>
+						<p>当今流行的浏览器(如:Firefox、Opera、Internet
+							Explorer、Chrome、Safari等等)中，有一些都是以自己的方式去理解CSS规范，这就会导致有的浏览器对CSS的解释与设计师的CSS定义初衷相冲突，使得网页的样子在某些浏览器下能正确按照设计师的想法显示，但有些浏览器却并没有按照设计师想要的样子显示出来，这就导致浏览器的兼容性问题。更糟的是，有的浏览器完全无视CSS的一些声明和属性。</p>
 					</div>
 					<div class="img-section">
 						<img src="img/pic02.jpg" alt="" />
@@ -76,37 +76,37 @@
 						<img src="img/pic03.jpg" alt="" />
 					</div>
 					<div class="text-section">
-						<h2>´Ò´ÒÈËÉú</h2>
-						<div class="sub-heading">ÄÄÐ©Äê¡£¡£¡£</div>
-						<p>µ±½ñÁ÷ÐÐµÄä¯ÀÀÆ÷(Èç:Firefox¡¢Opera¡¢Internet
-							Explorer¡¢Chrome¡¢SafariµÈµÈ)ÖÐ£¬ÓÐÒ»Ð©¶¼ÊÇÒÔ×Ô¼ºµÄ·½Ê½È¥Àí½âCSS¹æ·¶£¬Õâ¾Í»áµ¼ÖÂÓÐµÄä¯ÀÀÆ÷¶ÔCSSµÄ½âÊÍÓëÉè¼ÆÊ¦µÄCSS¶¨Òå³õÖÔÏà³åÍ»£¬Ê¹µÃÍøÒ³µÄÑù×ÓÔÚÄ³Ð©ä¯ÀÀÆ÷ÏÂÄÜÕýÈ·°´ÕÕÉè¼ÆÊ¦µÄÏë·¨ÏÔÊ¾£¬µ«ÓÐÐ©ä¯ÀÀÆ÷È´²¢Ã»ÓÐ°´ÕÕÉè¼ÆÊ¦ÏëÒªµÄÑù×ÓÏÔÊ¾³öÀ´£¬Õâ¾Íµ¼ÖÂä¯ÀÀÆ÷µÄ¼æÈÝÐÔÎÊÌâ¡£¸üÔãµÄÊÇ£¬ÓÐµÄä¯ÀÀÆ÷ÍêÈ«ÎÞÊÓCSSµÄÒ»Ð©ÉùÃ÷ºÍÊôÐÔ¡£</p>
+						<h2>匆匆人生</h2>
+						<div class="sub-heading">哪些年。。。</div>
+						<p>当今流行的浏览器(如:Firefox、Opera、Internet
+							Explorer、Chrome、Safari等等)中，有一些都是以自己的方式去理解CSS规范，这就会导致有的浏览器对CSS的解释与设计师的CSS定义初衷相冲突，使得网页的样子在某些浏览器下能正确按照设计师的想法显示，但有些浏览器却并没有按照设计师想要的样子显示出来，这就导致浏览器的兼容性问题。更糟的是，有的浏览器完全无视CSS的一些声明和属性。</p>
 					</div>
 				</div>
 			</section>
 			<section class="purple-section">
 				<div class="heading-wrapper">
-					<h2>·­¹ö°É¡¢Ð¡»ï¶ù×Ó£¡£¡£¡</h2>
+					<h2>翻滚吧、小伙儿子！！！</h2>
 					<div class="hr"></div>
 					<div class="sub-heading">
-						µ±ÎÒÃÇÓöµ½ÎÊÌâµÄÊ±ºò£¬×Ô¼ºÄÚÐÄ¿Ï¶¨ÊÇÓÐ¹ýË¼¿¼µÄ£¬°Ù¶ÈÒ²°ÙÁËºÜ¾Ã£¬ÊµÔÚ¼¬ÊÖ²ÅÈ¥ÎÊ±ðÈËµÄ¶Ô°É¡£ºÃµÄ£¬ÔÚÓÊ¼þ¹µÍ¨½»Á÷µÄÊ±ºò£¬Äã×Ô¼ºÄÚÐÄµÄÏë·¨¡¢Ë¼¿¼¹ý³ÌÊÇ·Ç³£ÖØÒªµÄ£¬ÄãÓ¦¸ÃÐ´ÏÂÀ´£¬Õâ¶ÔÓÚÎÊÌâµÄ½â¾ö·Ç³£ÓÐ°ïÖú¡£
+						当我们遇到问题的时候，自己内心肯定是有过思考的，百度也百了很久，实在棘手才去问别人的对吧。好的，在邮件沟通交流的时候，你自己内心的想法、思考过程是非常重要的，你应该写下来，这对于问题的解决非常有帮助。
 					</div>
 				</div>
 				<div class="card-group clearfix">
 					<div class="card">
-						<h3>±êÌâÉ½</h3>
-						<p>text-decoration¹ËÃûË¼Òâ¾ÍÊÇ¡°ÎÄ×Ö×°ÊÎ¡±µÄÒâË¼£¬ÎÒÃÇÆ½³£Ê¹ÓÃ¶àµÄ¾ÍÊÇÁ´½ÓÎÞ»®Ïß»òÕßhoverÏÂ»®Ïß</p>
+						<h3>标题山</h3>
+						<p>text-decoration顾名思意就是“文字装饰”的意思，我们平常使用多的就是链接无划线或者hover下划线</p>
 					</div>
 					<div class="card">
-						<h3>±êÌâÉ½</h3>
-						<p>text-decoration¹ËÃûË¼Òâ¾ÍÊÇ¡°ÎÄ×Ö×°ÊÎ¡±µÄÒâË¼£¬ÎÒÃÇÆ½³£Ê¹ÓÃ¶àµÄ¾ÍÊÇÁ´½ÓÎÞ»®Ïß»òÕßhoverÏÂ»®Ïß</p>
+						<h3>标题山</h3>
+						<p>text-decoration顾名思意就是“文字装饰”的意思，我们平常使用多的就是链接无划线或者hover下划线</p>
 					</div>
 					<div class="card">
-						<h3>±êÌâÉ½</h3>
-						<p>text-decoration¹ËÃûË¼Òâ¾ÍÊÇ¡°ÎÄ×Ö×°ÊÎ¡±µÄÒâË¼£¬ÎÒÃÇÆ½³£Ê¹ÓÃ¶àµÄ¾ÍÊÇÁ´½ÓÎÞ»®Ïß»òÕßhoverÏÂ»®Ïß</p>
+						<h3>标题山</h3>
+						<p>text-decoration顾名思意就是“文字装饰”的意思，我们平常使用多的就是链接无划线或者hover下划线</p>
 					</div>
 					<div class="card">
-						<h3>±êÌâÉ½</h3>
-						<p>text-decoration¹ËÃûË¼Òâ¾ÍÊÇ¡°ÎÄ×Ö×°ÊÎ¡±µÄÒâË¼£¬ÎÒÃÇÆ½³£Ê¹ÓÃ¶àµÄ¾ÍÊÇÁ´½ÓÎÞ»®Ïß»òÕßhoverÏÂ»®Ïß</p>
+						<h3>标题山</h3>
+						<p>text-decoration顾名思意就是“文字装饰”的意思，我们平常使用多的就是链接无划线或者hover下划线</p>
 					</div
 				</div>
 			</section>
@@ -118,9 +118,8 @@
 				<li>item</li>
 				<li>item</li>
 			</ul>
-			<div class="copy">&copy ÁÖÁÖÁÖ</div>
+			<div class="copy">&copy 林林林</div>
 		</footer>
 	</div>
 </body>
 </html>
-
